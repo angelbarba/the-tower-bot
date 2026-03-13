@@ -175,13 +175,8 @@ pure-python-adb
 
 ---
 
-## ⚠️ Advertencias
 
-- Este bot es para **uso personal**. No está afiliado ni aprobado por los desarrolladores de The Tower.
-- El uso de bots puede violar los términos de servicio del juego. Úsalo bajo tu propia responsabilidad.
-- Funciona únicamente en **BlueStacks sobre Windows**. No probado en otros emuladores.
 
----
 
 ## 🐛 Problemas comunes
 
@@ -199,6 +194,15 @@ adb connect 127.0.0.1:5555
 **El bot clickea en el lugar equivocado**
 - Verificar que BlueStacks está configurado en 720×1280 portrait.
 - Verificar que The Tower ocupa la pantalla completa dentro del emulador.
+
+---
+
+## 🙏 Agradecimientos
+
+Este proyecto tomó como referencia e inspiración el trabajo de **bjyxm**:
+👉 [https://github.com/bjyxm/the-tower](https://github.com/bjyxm/the-tower)
+
+Gracias por compartir tu código abiertamente.
 
 ---
 
